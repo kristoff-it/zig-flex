@@ -77,7 +77,7 @@ const Person = struct {
  
   pub fn name(p: *Person) []u8 {
       const bytes: [*]u8 = @ptrCast(p);
-      return bytes[@sizeOf(Person)..][0..p.name]; 
+      return bytes[@sizeOf(Person)..][0..p.name_len]; 
   }
 }
 ```
